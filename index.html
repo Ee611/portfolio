@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>刘芷依｜AI内容策划作品集</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="progress" aria-hidden="true"><i></i></div>
+
+    <header class="hero">
+      <nav class="nav">
+        <span>LIU ZHIYI</span>
+        <a href="#console">AI Console</a>
+      </nav>
+
+      <section class="hero-copy">
+        <p class="eyebrow">AI-POWERED CONTENT PORTFOLIO</p>
+        <h1>把工业产品<br><span>做成可转化内容</span></h1>
+        <p class="subline">B端内容策划 / AI工具链 / 拍摄剪辑 / 线索转化</p>
+        <div class="hero-proof">
+          <span>200+ Videos</span>
+          <span>52w Conversion</span>
+          <span>Full Process</span>
+        </div>
+      </section>
+
+      <section class="hero-deck" aria-label="AI内容能力展示">
+        <div class="deck-shell">
+          <div class="deck-top">
+            <span>Content Command Deck</span>
+            <i>Live</i>
+          </div>
+          <div class="deck-main">
+            <div class="deck-line">
+              <small>INPUT</small>
+              <strong>工业产品卖点 / 客户痛点 / 平台目标</strong>
+            </div>
+            <div class="tool-stack">
+              <span>ChatGPT</span>
+              <span>DeepSeek</span>
+              <span>Codex</span>
+              <span>即梦</span>
+              <span>Nanobanana</span>
+              <span>小云雀</span>
+            </div>
+            <div class="deck-line output">
+              <small>OUTPUT</small>
+              <strong>选题 · 脚本 · 分镜 · 封面 · 标题 · 评论承接</strong>
+            </div>
+          </div>
+          <div class="deck-rail">
+            <span>Brief</span>
+            <span>Script</span>
+            <span>Shoot</span>
+            <span>Edit</span>
+            <span>Lead</span>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="proof-bar reveal">
+        <article><strong data-count="14000" data-mode="wan">0</strong><span>账号获赞</span></article>
+        <article><strong data-count="5843">0</strong><span>主账号粉丝</span></article>
+        <article><strong data-count="200" data-prefix="约" data-suffix="条">0</strong><span>视频内容</span></article>
+        <article><strong data-count="52" data-prefix="约" data-suffix="万">0</strong><span>单月成交</span></article>
+      </section>
+
+      <section class="section reveal" id="console">
+        <div class="section-title">
+          <p>AI TOOLCHAIN</p>
+          <h2>各类AI工具不是罗列，是分工协作</h2>
+        </div>
+
+        <div class="tool-os">
+          <aside class="tool-menu">
+            <button class="tool-btn active" data-tool="chatgpt" type="button">ChatGPT</button>
+            <button class="tool-btn" data-tool="deepseek" type="button">DeepSeek</button>
+            <button class="tool-btn" data-tool="codex" type="button">Codex</button>
+            <button class="tool-btn" data-tool="jimeng" type="button">即梦</button>
+            <button class="tool-btn" data-tool="nanobanana" type="button">Nanobanana</button>
+            <button class="tool-btn" data-tool="xiaoyunque" type="button">小云雀</button>
+          </aside>
+
+          <section class="tool-screen">
+            <div class="screen-top">
+              <span></span><span></span><span></span>
+              <b id="toolRole">内容策略 / 脚本生成</b>
+            </div>
+            <div class="screen-body">
+              <p class="screen-label" id="toolName">ChatGPT</p>
+              <h3 id="toolTitle">把产品卖点转成客户听得懂的内容结构</h3>
+              <div class="mini-flow" id="toolFlow"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-title">
+          <p>LIVE DEMO</p>
+          <h2>现场生成一条工业内容方案</h2>
+        </div>
+
+        <div class="demo-console">
+          <div class="selectors">
+            <label>产品
+              <select id="productSelect">
+                <option value="hydraulic">抗磨液压油</option>
+                <option value="cutting">切削液</option>
+                <option value="gear">工业齿轮油</option>
+                <option value="management">油液管理服务</option>
+              </select>
+            </label>
+            <label>平台
+              <select id="platformSelect">
+                <option value="douyin">抖音 / 视频号</option>
+                <option value="wechat">公众号</option>
+                <option value="xiaohongshu">小红书</option>
+                <option value="zhihu">知乎</option>
+              </select>
+            </label>
+            <label>目标
+              <select id="goalSelect">
+                <option value="lead">获客咨询</option>
+                <option value="trust">建立信任</option>
+                <option value="education">降低理解成本</option>
+                <option value="case">案例转化</option>
+              </select>
+            </label>
+          </div>
+          <div class="generated">
+            <div class="match" id="scoreBadge">MATCH 94%</div>
+            <h3 id="outputTitle"></h3>
+            <div class="generated-grid">
+              <article><span>HOOK</span><p id="hookOutput"></p></article>
+              <article><span>TOPIC</span><p id="topicOutput"></p></article>
+              <article class="wide"><span>SHOT LIST</span><ol id="scriptOutput"></ol></article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-title">
+          <p>SHOOT / EDIT / OPERATE</p>
+          <h2>拍摄剪辑能力，用流程和证据表达</h2>
+        </div>
+
+        <div class="studio-board">
+          <div class="studio-flow">
+            <article><b>01</b><h3>选题</h3><p>评论区反推需求</p></article>
+            <article><b>02</b><h3>拍摄</h3><p>设备特写 / 运转状态</p></article>
+            <article><b>03</b><h3>剪辑</h3><p>前3秒钩子 / 强字幕</p></article>
+            <article><b>04</b><h3>发布</h3><p>标题标签 / 私信承接</p></article>
+          </div>
+          <div class="evidence-strip">
+            <figure><img src="assets/douyin-account-main.jpg" alt="账号数据"><figcaption>账号数据</figcaption></figure>
+            <figure><img src="assets/comment-price-123.jpg" alt="评论询价"><figcaption>询价评论</figcaption></figure>
+            <figure><img src="assets/video-performance.jpg" alt="视频画面"><figcaption>视频素材</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-title">
+          <p>WORK LINKS</p>
+          <h2>可跳转查看作品账号</h2>
+        </div>
+        <div class="links-grid">
+          <a class="work-link" href="https://weixin.qq.com/sph/AuQ1gJYCkm" target="_blank" rel="noopener">
+            <span>视频号</span>
+            <strong>成飞自动化包装设备</strong>
+            <em>打开主页</em>
+          </a>
+          <a class="work-link" href="https://weixin.qq.com/sph/ArezfIOQld" target="_blank" rel="noopener">
+            <span>视频号</span>
+            <strong>成飞茶叶包装机覆膜机</strong>
+            <em>打开主页</em>
+          </a>
+          <a class="work-link" href="https://www.douyin.com/search/%E6%88%90%E9%A3%9E%E6%9C%BA%E6%A2%B0-%E5%8C%85%E8%A3%85%E6%96%B9%E6%A1%88%E5%BA%93" target="_blank" rel="noopener">
+            <span>抖音</span>
+            <strong>成飞机械-包装方案库</strong>
+            <em>搜索查看</em>
+          </a>
+          <a class="work-link" href="https://www.douyin.com/search/%E6%88%90%E9%A3%9E%E8%8C%B6%E5%8F%B6%E5%8C%85%E8%A3%85%E6%96%B9%E6%A1%88%E4%B8%AD%E5%BF%83" target="_blank" rel="noopener">
+            <span>抖音</span>
+            <strong>成飞茶叶包装方案中心</strong>
+            <em>搜索查看</em>
+          </a>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-title">
+          <p>COPYWRITING CASES</p>
+          <h2>工业润滑油内容脚本案例</h2>
+        </div>
+        <div class="script-cases">
+          <div class="case-tabs">
+            <button class="case-tab active" data-case="cost" type="button">降本型</button>
+            <button class="case-tab" data-case="cutting" type="button">避坑型</button>
+            <button class="case-tab" data-case="trust" type="button">信任型</button>
+          </div>
+          <article class="case-screen">
+            <div class="case-meta">
+              <span id="casePlatform">抖音 / 视频号</span>
+              <span id="caseGoal">精准询盘</span>
+            </div>
+            <h3 id="caseTitle">液压油便宜了，设备为什么更容易出问题？</h3>
+            <div class="case-grid">
+              <div>
+                <small>3s Hook</small>
+                <p id="caseHook">同样是换液压油，为什么有的工厂越换越容易停机？</p>
+              </div>
+              <div>
+                <small>Core Copy</small>
+                <p id="caseCopy">液压油不是只看价格，真正影响成本的是温升、磨损、换油周期和停机时间。</p>
+              </div>
+              <div>
+                <small>Shot Design</small>
+                <p id="caseShot">设备运行特写 → 油液状态 → 温升/磨损字幕 → 技术人员检测。</p>
+              </div>
+              <div>
+                <small>CTA</small>
+                <p id="caseCta">评论区留下设备类型和当前问题，先判断是否需要调整油品。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-title">
+          <p>PLATFORM SYSTEM</p>
+          <h2>同一产品，不同平台不同打法</h2>
+        </div>
+        <div class="platform-tabs">
+          <button class="tab active" data-tab="douyin" type="button">短视频</button>
+          <button class="tab" data-tab="wechat" type="button">公众号</button>
+          <button class="tab" data-tab="xiaohongshu" type="button">小红书</button>
+          <button class="tab" data-tab="zhihu" type="button">知乎</button>
+        </div>
+        <div class="strategy-card">
+          <p id="strategyTag"></p>
+          <h3 id="strategyTitle"></h3>
+          <div id="strategyList"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <strong>刘芷依</strong>
+      <span>内容策划 / 品牌策划 / 新媒体运营</span>
+      <span>13686122826 ｜ ee-21@qq.com</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
